@@ -1,0 +1,94 @@
+/* sass is commented out
+$color-primary: #3046C5;
+$color-secondary: #5637dd;
+$color-pale: #CEC8FF;
+$color-mid: #901CAD;
+$color-dark: #60106b;
+$color-black-transparent: rgba(0, 0, 0, 0.5);
+$color-teal: #17A2B8; 
+$body-font: "Open Sans", sans-serif;
+$header-font: "Lobster", cursive;
+*/
+
+body {
+    font-family:"Open Sans", san-serif;
+    background-color: #3046C5;
+}
+
+h1, h2, h3 {
+    font-family: "Lobster", cursive;
+}
+h5 {
+    text-white;
+}
+
+h2 {
+    color: #3046C5;
+}
+
+header {
+    h2 {
+        color: #CEC8FF;
+    }
+}
+
+
+
+footer {
+    background-image:linear-gradient(#CEC8FF, white);
+    padding: 20px 0;
+}
+
+header {
+    padding:30px;
+    background-image: linear-gradient(to right, #5637DD, #3046C5, #60106B);
+    color: white;
+}
+
+header h2 {
+    color:#CEC8FF;
+}
+
+.navbar {
+    background-color:  #901CAD;
+}
+
+.carousel {
+    border: solid #5637dd;
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5)
+}
+
+.row-content {
+    padding: 50px 0;
+    border-bottom: 1px ridge; 
+    min-height: 200px;   
+}
+
+background-color {
+    background-color: teal;
+}
+
+.accordion-button {
+    background-color: #d3d3d3;
+}
+
+#reserveModal {
+    .modal-header {
+        background-color: $color-teal;
+        color: rgb(207, 194, 119);
+    }
+}
+
+#loginModal {
+    .modal-header {
+        background-color: $color-mid;
+        color: rgb(83, 54, 10);
+    }
+}
+
+/* import is commented out
+@import 'modal';
+@import 'review-section' */
